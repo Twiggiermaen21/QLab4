@@ -1,0 +1,24 @@
+2026-01-06 18:42:39 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Błąd składniowy w wyrażeniu SQL "BOOK_ENTITY[*]"; oczekiwano "BACKUP, BEGIN"
+Syntax error in SQL statement "BOOK_ENTITY[*]"; expected "BACKUP, BEGIN"; SQL statement:
+BOOK_ENTITY [42001-199]
+2026-01-06 18:42:56 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Błąd składniowy w wyrażeniu SQL "BOOK_ENTITY[*]"; oczekiwano "BACKUP, BEGIN"
+Syntax error in SQL statement "BOOK_ENTITY[*]"; expected "BACKUP, BEGIN"; SQL statement:
+BOOK_ENTITY [42001-199]
+2026-01-06 18:45:11 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Błąd składniowy w wyrażeniu SQL "BOOK_ENTITY[*]"; oczekiwano "BACKUP, BEGIN"
+Syntax error in SQL statement "BOOK_ENTITY[*]"; expected "BACKUP, BEGIN"; SQL statement:
+BOOK_ENTITY [42001-199]
+2026-01-06 18:45:44 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabela "BOOK_ENITY" nie istnieje
+Table "BOOK_ENITY" not found; SQL statement:
+Select * from book_enity [42102-199]
+2026-01-06 18:45:47 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabela "BOOK_ENITY" nie istnieje
+Table "BOOK_ENITY" not found; SQL statement:
+Select * from book_enity [42102-199]
+2026-01-06 18:45:55 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabela "BOOK_ENITYBOOK_ENTITY" nie istnieje
+Table "BOOK_ENITYBOOK_ENTITY" not found; SQL statement:
+Select * from book_enityBOOK_ENTITY [42102-199]
